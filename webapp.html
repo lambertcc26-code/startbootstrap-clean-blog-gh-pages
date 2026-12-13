@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A quick, five-letter word guessing game.">
+    <title>Five Letter — Word Game</title>
+    <link rel="stylesheet" href="css/webapp.css">
+    <script src="js/wordgame.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#game">Skip to game</a>
+    <header class="topbar">
+        <a class="home-link" href="index.html">Carson Lambert <span>/ Portfolio</span></a>
+        <span class="game-label">A LITTLE WORD GAME</span>
+    </header>
+
+    <main class="game-shell" id="game">
+        <section class="game-intro" aria-labelledby="game-title">
+            <p class="eyebrow">Six tries. One word.</p>
+            <h1 id="game-title">Five Letter</h1>
+            <p>Find the hidden word. After each guess, the colors show how close you are.</p>
+        </section>
+
+        <section class="play-area" aria-label="Word guessing game">
+            <div class="game-toolbar">
+                <p id="puzzle-number">Puzzle 1</p>
+                <button class="new-game-button" id="new-game" type="button">New game</button>
+            </div>
+
+            <div class="board" id="board" role="grid" aria-label="Six guesses of five letters" tabindex="0"></div>
+            <p class="game-message" id="game-message" role="status" aria-live="polite">Type a five-letter word, then press Enter.</p>
+
+            <div class="keyboard" id="keyboard" aria-label="On-screen keyboard">
+                <div class="keyboard-row">
+                    <button class="key" data-key="Q" type="button">Q</button>
+                    <button class="key" data-key="W" type="button">W</button>
+                    <button class="key" data-key="E" type="button">E</button>
+                    <button class="key" data-key="R" type="button">R</button>
+                    <button class="key" data-key="T" type="button">T</button>
+                    <button class="key" data-key="Y" type="button">Y</button>
+                    <button class="key" data-key="U" type="button">U</button>
+                    <button class="key" data-key="I" type="button">I</button>
+                    <button class="key" data-key="O" type="button">O</button>
+                    <button class="key" data-key="P" type="button">P</button>
+                </div>
+                <div class="keyboard-row">
+                    <button class="key" data-key="A" type="button">A</button>
+                    <button class="key" data-key="S" type="button">S</button>
+                    <button class="key" data-key="D" type="button">D</button>
+                    <button class="key" data-key="F" type="button">F</button>
+                    <button class="key" data-key="G" type="button">G</button>
+                    <button class="key" data-key="H" type="button">H</button>
+                    <button class="key" data-key="J" type="button">J</button>
+                    <button class="key" data-key="K" type="button">K</button>
+                    <button class="key" data-key="L" type="button">L</button>
+                </div>
+                <div class="keyboard-row">
+                    <button class="key key-wide" data-key="ENTER" type="button">Enter</button>
+                    <button class="key" data-key="Z" type="button">Z</button>
+                    <button class="key" data-key="X" type="button">X</button>
+                    <button class="key" data-key="C" type="button">C</button>
+                    <button class="key" data-key="V" type="button">V</button>
+                    <button class="key" data-key="B" type="button">B</button>
+                    <button class="key" data-key="N" type="button">N</button>
+                    <button class="key" data-key="M" type="button">M</button>
+                    <button class="key key-wide" data-key="BACKSPACE" type="button" aria-label="Delete letter">⌫</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-to-play" aria-labelledby="how-title">
+            <h2 id="how-title">How to play</h2>
+            <ul class="legend">
+                <li><span class="sample-tile correct" aria-hidden="true">A</span><span>Right letter, right place</span></li>
+                <li><span class="sample-tile present" aria-hidden="true">B</span><span>Right letter, wrong place</span></li>
+                <li><span class="sample-tile absent" aria-hidden="true">C</span><span>Letter is not in the word</span></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <a href="index.html">Back to Carson's portfolio</a>
+    </footer>
+</body>
+</html>

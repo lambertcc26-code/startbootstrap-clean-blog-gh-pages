@@ -1,0 +1,133 @@
+body {
+    background: #f3f5f7;
+    color: #172338;
+}
+
+.profile-hero {
+    min-height: 420px;
+    margin-bottom: 0;
+    padding: 6rem 0;
+    display: flex;
+    align-items: center;
+    background-position: center 56%;
+}
+
+.profile-hero::before {
+    background: linear-gradient(110deg, rgba(10, 25, 45, 0.88), rgba(10, 25, 45, 0.28));
+    opacity: 1;
+}
+
+.profile-hero .site-heading {
+    position: relative;
+    z-index: 1;
+    text-align: left;
+}
+
+.profile-hero .site-heading h1 {
+    margin-bottom: 1rem;
+    font-family: "Lora", Georgia, serif;
+    font-size: clamp(3rem, 7vw, 5.25rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+}
+
+.profile-hero .site-heading .subheading {
+    margin-top: 0;
+    color: #e4edf5;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 400;
+    letter-spacing: 0.03em;
+}
+
+.profile-main {
+    padding: 4.5rem 0 5.5rem;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.profile-card {
+    min-height: 230px;
+    padding: 2rem;
+    border: 1px solid #e5e9ef;
+    border-top: 4px solid #c34a3d;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(24, 39, 58, 0.07);
+}
+
+.profile-label {
+    margin: 0 0 1rem;
+    color: #68778a;
+    font-family: "Open Sans", sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.profile-card h2 {
+    margin: 0 0 1.25rem;
+    color: #172338;
+    font-family: "Lora", Georgia, serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.profile-detail {
+    margin: 0;
+    color: #35445a;
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.profile-detail span {
+    color: #68778a;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skill-list li {
+    padding: 0.45rem 0.75rem;
+    border-radius: 999px;
+    background: #edf2f7;
+    color: #263b54;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+footer {
+    background: #fff;
+}
+
+@media (max-width: 767.98px) {
+    .profile-hero {
+        min-height: 340px;
+        padding: 5rem 0;
+    }
+
+    .profile-main {
+        padding: 2.5rem 0 3rem;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .profile-card {
+        min-height: 0;
+        padding: 1.5rem;
+    }
+}
