@@ -107,6 +107,28 @@ body {
     font-weight: 600;
 }
 
+.project-link-wrap {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.project-link {
+    display: inline-block;
+    padding: 0.8rem 1.1rem;
+    border: 2px solid #c34a3d;
+    border-radius: 0.5rem;
+    color: #c34a3d;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.project-link:hover,
+.project-link:focus {
+    background: #c34a3d;
+    color: #fff;
+}
+
 footer {
     background: #fff;
 }
